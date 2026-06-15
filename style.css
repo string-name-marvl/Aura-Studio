@@ -1,0 +1,424 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.mainC {
+  background-color: #0d1f23;
+  color: #a0a4a7;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgb(13, 31, 35, 1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 8em;
+  border-bottom: 0.9px solid #20323a;
+}
+
+.navbar .logo {
+  font-size: 19px;
+  font-family:
+    "Fraunces" "Times New Roman",
+    serif;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.navbar .navRight {
+  display: flex;
+  font-family: sans-serif;
+}
+
+.navbar .navRight a {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #a0a4a7;
+}
+
+.navbar .navRight a:hover {
+  color: #46717e;
+}
+
+/* HERO */
+#hero {
+  margin-top: 10px;
+  margin-bottom: 370px;
+  padding-top: 320px;
+}
+
+.heroC {
+  display: flex;
+  flex-direction: column;
+  display: inline-block;
+  align-items: center;
+  padding: 0 8em;
+}
+
+.heroC .p1 {
+  font-size: 14px;
+  font-family: sans-serif;
+  letter-spacing: 5px;
+  font-weight: 100;
+  color: #a0a4a7;
+}
+
+.heroC h1 {
+  font-size: 140px;
+  font-family:
+    "Fraunces" "Times New Roman",
+    serif;
+  font-weight: 400;
+  color: #d3d9dd;
+  letter-spacing: 0.1px;
+  word-spacing: 0.1px;
+  /* margin-top: 20px; */
+}
+
+.heroC .p2 {
+  font-size: 22px;
+  color: #d3d9dd;
+  font-family: sans-serif;
+  margin-top: 20px;
+  font-weight: 400;
+}
+
+.heroC button {
+  margin: 50px 0 0;
+}
+
+.heroC .heroBtn {
+  padding: 13px 25px;
+  border-radius: 50px;
+  border: none;
+  background-color: #2a444c;
+  color: #d3d9dd;
+  transition: all ease 15ms;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: 0.1s ease;
+}
+
+.heroC .heroBtn:hover {
+  background-color: #3b5d67;
+  color: #d9e0e4;
+}
+
+/* ABOUT */
+
+/* #about{
+  margin-bottom: 350px;
+  border-bottom: 0.9px solid #20323a ;
+}  */
+
+.aboutC {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-bottom: 0.9px solid #20323a;
+  margin-bottom: 300px;
+  /* margin: 0 0 0 27%; */
+}
+
+.aboutC h3 {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 100;
+  letter-spacing: 5px;
+  margin-bottom: 30px;
+}
+
+.aboutC .bigP {
+  font-size: 50px;
+  color: #d3d9dd;
+  margin-bottom: 30px;
+}
+
+.aboutC .smallP {
+  font-size: 20px;
+  font-weight: 200;
+  margin-bottom: 350px;
+}
+
+/* Services */
+
+#services {
+  margin-bottom: 300px;
+}
+
+.serviceC {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  display: inline-block;
+  align-items: center;
+  text-align: center;
+  border-bottom: 0.9px solid #20323a;
+}
+
+.serviceC h3 {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 100;
+  letter-spacing: 5px;
+  margin-bottom: 30px;
+}
+
+.serviceC .p1 {
+  font-size: 50px;
+  color: #d3d9dd;
+  margin-bottom: 30px;
+}
+
+.sCard {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 300px;
+}
+
+.card {
+  width: 380px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* justify-content: center; */
+  text-align: left;
+  gap: 1.2em;
+  cursor: pointer;
+}
+
+.card h1 {
+  font-family:
+    "Fraunces" "Times New Roman",
+    serif;
+}
+
+.card p {
+  font-family: sans-serif;
+}
+
+.card .cardnum {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 50;
+  letter-spacing: 3px;
+}
+
+.c1 {
+  border: 1px solid #20323a;
+  padding: 70px 30px;
+  transition: background 0.2s ease;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+.c1:hover {
+  background-color: #14282e;
+}
+
+.c2 {
+  border: 1px solid #20323a;
+  padding: 70px 30px;
+  transition: background 0.2s ease;
+}
+
+.c2:hover {
+  background-color: #14282e;
+}
+
+.c3 {
+  border: 1px solid #20323a;
+  padding: 70px 30px;
+  transition: background 0.2s ease;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.c3:hover {
+  background-color: #14282e;
+}
+
+/* Contact */
+
+/* #contact {
+  margin-bottom: 300px;
+} */
+
+.contactC {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  border-bottom: 0.9px solid #20323a;
+  /* margin-bottom: 50px; */
+}
+
+.contactT {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contactT h2 {
+  display: inline-block;
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 100;
+  letter-spacing: 5px;
+  margin-bottom: 30px;
+}
+
+.contactT p {
+  font-size: 50px;
+  color: #d3d9dd;
+  margin-bottom: 30px;
+}
+
+.input {
+  position: relative;
+  margin: 20px 0;
+}
+
+.input input,
+.input .message {
+  width: 300px;
+  padding: 10px 5px;
+  border: none;
+  border-bottom: 2px dotted #69818d;
+  background: transparent;
+  color: #afb3b7;
+  outline: none;
+}
+
+.input input {
+  margin-bottom: 30px;
+}
+
+.input .message {
+  margin-bottom: 20px;
+}
+
+.input .message {
+  /* display: inline-block;
+  margin-bottom: 40px; */
+}
+
+.input label {
+  position: absolute;
+  left: 5px;
+  top: 10px;
+  color: #a0a4a7;
+  font-family: sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-size: 14px;
+  transition: 0.3s ease;
+  pointer-events: none;
+}
+
+.input input:focus + label,
+.input input:valid + label,
+.input .message:focus + label,
+.input .message:valid + label {
+  top: -20px;
+  font-size: 12px;
+  color: rgb(71, 87, 95);
+}
+
+.contactC button {
+  padding: 13px 25px;
+  border-radius: 50px;
+  border: none;
+  background-color: #2a444c;
+  color: #d3d9dd;
+  transition: all ease 15ms;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: 0.1s ease;
+  margin-bottom: 100px;
+  margin-left: 143px;
+}
+
+.contactC button:hover {
+  background-color: #3b5d67;
+  color: #d9e0e4;
+}
+
+/* FOOTER */
+
+.footerC {
+  margin-bottom: 0;
+}
+
+.footerT {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.footerT p {
+  font-family: sans-serif;
+  font-weight: 400;
+  color: #a0a4a7;
+}
+
+#btt {
+  position: fixed;
+  padding: 10px;
+  border-radius: 100%;
+  border: none;
+  background-color: hsl(195, 40%, 6%, 0.4);
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.1s ease;
+}
+
+#btt.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#btt:hover {
+  background-color: #1c2c31;
+  color: #d9e0e4;
+}
+
+button .fa-arrow-up {
+  color: #a0a4a7;
+}
